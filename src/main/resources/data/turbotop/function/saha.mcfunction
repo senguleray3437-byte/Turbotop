@@ -1,0 +1,17 @@
+fill ~-21 ~ ~-37 ~21 ~8 ~37 minecraft:air
+fill ~-20 ~-1 ~-32 ~20 ~-1 ~32 minecraft:packed_ice
+fill ~-20 ~-1 ~ ~20 ~-1 ~ minecraft:blue_ice
+fill ~-21 ~-1 ~-33 ~-21 ~6 ~33 minecraft:glass
+fill ~21 ~-1 ~-33 ~21 ~6 ~33 minecraft:glass
+fill ~-20 ~-1 ~-33 ~20 ~6 ~-33 minecraft:light_blue_stained_glass
+fill ~-20 ~-1 ~33 ~20 ~6 ~33 minecraft:orange_stained_glass
+fill ~-5 ~-1 ~-37 ~5 ~-1 ~-33 minecraft:blue_concrete
+fill ~-5 ~-1 ~33 ~5 ~-1 ~37 minecraft:orange_concrete
+fill ~-5 ~ ~-33 ~5 ~3 ~-33 minecraft:air
+fill ~-5 ~ ~33 ~5 ~3 ~33 minecraft:air
+fill ~-6 ~ ~-37 ~-6 ~4 ~-34 minecraft:blue_concrete
+fill ~6 ~ ~-37 ~6 ~4 ~-34 minecraft:blue_concrete
+fill ~-5 ~ ~-37 ~5 ~4 ~-37 minecraft:blue_concrete
+fill ~-6 ~ ~34 ~-6 ~4 ~37 minecraft:orange_concrete
+fill ~6 ~ ~34 ~6 ~4 ~37 minecraft:orange_concrete
+fill ~-5 ~ ~37 ~5 ~4 ~37 minecraft:orange_concrete

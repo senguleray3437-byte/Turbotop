@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "turbotop",
+  "version": "${version}",
+  "name": "Turbo Top",
+  "description": "Tekneli araba futbolu: boost ve zıplama",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "dev.turbotop.TurboTopClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
